@@ -1,0 +1,6 @@
+{
+  "name": "FUTURE MUSEUM",
+  "description": "Zamonaviy arxitektura va interaktiv 3D eksponatlarga ega virtual muzey: Kosmos, Robototexnika, Kelajak transporti, Sun'iy intellekt va Qadimgi ixtirolar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
